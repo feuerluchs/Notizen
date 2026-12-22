@@ -1,0 +1,5 @@
+// Legt die App auf dem Gerät ab, damit sie ohne Internet startet
+const V = 'notizen-04d7acb2bd', FILES = ["./", "app.js", "img/icon-180.png", "img/icon-192.png", "img/icon-512.png", "img/marble.jpg", "img/podcast-bg.jpg", "index.html", "lib/pdf.min.js", "lib/pdf.worker.min.js", "lite.js", "manifest.webmanifest", "style.css"];
+self.addEventListener('install', (e) => e.waitUntil(caches.open(V).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
+self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((x) => x.startsWith('notizen-') && x !== V).map((x) => caches.delete(x)))).then(() => self.clients.claim())));
+self.addEventListener('fetch', (e) => { const u = new URL(e.request.url); if (e.request.method !== 'GET' || u.origin !== location.origin) return; e.respondWith(caches.match(e.request, { ignoreSearch: true }).then((r) => r || fetch(e.request).catch(() => e.request.mode === 'navigate' ? caches.match('./index.html') : Response.error()))); });

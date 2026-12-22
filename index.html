@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Notizen</title>
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="icon" href="img/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Notizen">
+<meta name="theme-color" content="#0d0f13">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="booting lite">
+<div id="shade"></div>
+
+<div id="viewport"><div id="stage">
+  <div class="layer deco">
+    <svg id="rings" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g fill="none" stroke="currentColor">
+          <line x1="-50" y1="450" x2="1650" y2="450" stroke-opacity=".08"/>
+          <line x1="800" y1="-50" x2="800" y2="950" stroke-opacity=".04"/>
+          <circle cx="800" cy="450" r="300" stroke-opacity=".07"/>
+          <circle class="spin" cx="800" cy="450" r="380" stroke-opacity=".12" stroke-dasharray="2 10"/>
+          <circle class="spin-rev" cx="800" cy="450" r="470" stroke-opacity=".08" stroke-dasharray="120 30 6 30"/>
+          <circle cx="800" cy="450" r="620" stroke-opacity=".05"/>
+          <circle class="acc-stroke" cx="470" cy="250" r="14" stroke-width="2"/>
+          <circle class="acc-stroke" cx="470" cy="250" r="3" fill="currentColor"/>
+        </g>
+        <g class="plus" stroke="currentColor" stroke-opacity=".35">
+          <path d="M240 180h14M247 173v14"/><path d="M420 760h14M427 753v14"/><path d="M1340 690h14M1347 683v14"/>
+          <path d="M1460 330h14M1467 323v14"/><path d="M560 120h14M567 113v14"/><path d="M1080 820h14M1087 813v14"/>
+          <path d="M140 520h14M147 513v14"/><path d="M990 90h14M997 83v14"/><path d="M700 830h14M707 823v14"/>
+        </g>
+      </svg>
+    <div id="jet" class="bp" aria-hidden="true">
+      <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
+      <svg class="bp-svg jet-over" viewBox="0 0 469 696">
+        <g class="lock" fill="none" stroke-width="3"><path d="M-24 6 v-30 h30 M493 6 v-30 h-30 M-24 690 v30 h30 M493 690 v30 h-30"/></g>
+        <g class="bp-t jet-t" fill="currentColor"><text x="-24" y="-40">SUKHOI SU-57 · PLAN VIEW</text><text x="234" y="752" text-anchor="middle">14.10 m</text></g>
+      </svg>
+    </div>
+    <div id="bpR77" class="bp" title="R-77 starten"><svg class="bp-svg" viewBox="-14 -58 384 116">
+  <g fill="none" stroke="currentColor" stroke-linejoin="round">
+    <path class="bp-o" d="M0.0 0.0 L4.8 -4.4 L9.6 -6.0 L14.4 -7.1 L19.2 -8.0 L24.0 -8.7 L28.8 -9.2 L33.6 -9.5 L38.4 -9.8 L43.2 -9.9 L48.0 -10.0 L352.0 -10.0 L356.0 -8.0 L356 8 356.0 8.0 L352.0 10.0 L48.0 10.0 L43.2 9.9 L38.4 9.8 L33.6 9.5 L28.8 9.2 L24.0 8.7 L19.2 8.0 L14.4 7.1 L9.6 6.0 L4.8 4.4 L0.0 0.0 Z"/>
+    <path class="bp-m" d="M150.0 -10.0 L170.0 -22.0 L206.0 -22.0 L212.0 -10.0 M150.0 10.0 L170.0 22.0 L206.0 22.0 L212.0 10.0 M318.0 -10.0 L318.0 -36.0 L346.0 -36.0 L346.0 -10.0 M318.0 10.0 L318.0 36.0 L346.0 36.0 L346.0 10.0"/>
+    <path class="bp-f" d="M48.0 -10.0 L48.0 10.0 M62.0 -10.0 L62.0 10.0 M124.0 -10.0 L124.0 10.0 M190.0 -10.0 L190.0 10.0 M236.0 -10.0 L236.0 10.0 M300.0 -10.0 L300.0 10.0 M340.0 -10.0 L340.0 10.0 M10.0 -5.4 L10.0 5.4 M0.0 0.0 L352.0 0.0 M166.0 -18.0 L208.0 -18.0 M166.0 18.0 L208.0 18.0 M318.0 -14.3 L346.0 -14.3 M318.0 -18.7 L346.0 -18.7 M318.0 -23.0 L346.0 -23.0 M318.0 -27.3 L346.0 -27.3 M318.0 -31.7 L346.0 -31.7 M325.0 -10.0 L325.0 -36.0 M332.0 -10.0 L332.0 -36.0 M339.0 -10.0 L339.0 -36.0 M318.0 -10.0 L346.0 -36.0 M346.0 -10.0 L318.0 -36.0 M318.0 14.3 L346.0 14.3 M318.0 18.7 L346.0 18.7 M318.0 23.0 L346.0 23.0 M318.0 27.3 L346.0 27.3 M318.0 31.7 L346.0 31.7 M325.0 10.0 L325.0 36.0 M332.0 10.0 L332.0 36.0 M339.0 10.0 L339.0 36.0 M318.0 10.0 L346.0 36.0 M346.0 10.0 L318.0 36.0"/>
+    <path class="bp-d" d="M0.0 40.0 L356.0 40.0 M0.0 35.0 L0.0 45.0 M356.0 35.0 L356.0 45.0 M0.0 40.0 L6.0 37.0 M0.0 40.0 L6.0 43.0 M356.0 40.0 L350.0 37.0 M356.0 40.0 L350.0 43.0"/>
+  </g>
+  <g class="bp-t" fill="currentColor">
+    <text x="0" y="-44">R-77 · RVV-AE · SIDE VIEW</text>
+    <text x="178" y="54" text-anchor="middle">3.60 m</text>
+  </g>
+  <path class="bp-trail" d="M360 0 H1260"/><g class="bp-flame"><path d="M356 -7 Q392 -4 430 0 Q392 4 356 7 Z"/><path class="core" d="M356 -3.5 Q378 -2 396 0 Q378 2 356 3.5 Z"/></g>
+</svg></div>
+      <div id="bpR77f" class="bp" aria-hidden="true"><svg class="bp-svg" viewBox="-90 -92 180 184">
+  <g fill="none" stroke="currentColor">
+    <circle class="bp-o" r="20"/><circle class="bp-f" r="13"/><circle class="bp-f" r="6"/>
+    <path class="bp-m" d="M13.1 15.2 L30.1 32.2 L32.2 30.1 L15.2 13.1 M46.7 26.9 L26.9 46.7 L35.4 55.2 L55.2 35.4 Z M-15.2 13.1 L-32.2 30.1 L-30.1 32.2 L-13.1 15.2 M-26.9 46.7 L-46.7 26.9 L-55.2 35.4 L-35.4 55.2 Z M-13.1 -15.2 L-30.1 -32.2 L-32.2 -30.1 L-15.2 -13.1 M-46.7 -26.9 L-26.9 -46.7 L-35.4 -55.2 L-55.2 -35.4 Z M15.2 -13.1 L32.2 -30.1 L30.1 -32.2 L13.1 -15.2 M26.9 -46.7 L46.7 -26.9 L55.2 -35.4 L35.4 -55.2 Z"/>
+    <path class="bp-f" d="M41.7 31.8 L50.2 40.3 M36.8 36.8 L45.3 45.3 M31.8 41.7 L40.3 50.2 M14.1 14.1 L36.8 36.8 M-31.8 41.7 L-40.3 50.2 M-36.8 36.8 L-45.3 45.3 M-41.7 31.8 L-50.2 40.3 M-14.1 14.1 L-36.8 36.8 M-41.7 -31.8 L-50.2 -40.3 M-36.8 -36.8 L-45.3 -45.3 M-31.8 -41.7 L-40.3 -50.2 M-14.1 -14.1 L-36.8 -36.8 M31.8 -41.7 L40.3 -50.2 M36.8 -36.8 L45.3 -45.3 M41.7 -31.8 L50.2 -40.3 M14.1 -14.1 L36.8 -36.8 M-80 0 H80 M0 -80 V80" stroke-dasharray="2 4"/>
+  </g>
+  <g class="bp-t" fill="currentColor"><text x="-88" y="-80">R-77 · FRONT</text><text x="-88" y="88">⌀ 0.20 m</text></g>
+</svg></div>
+  </div>
+  <div class="layer" id="bgimg"></div>
+
+  <header class="plane">
+    <!-- PC: Endfield starten -->
+    <button class="corner tl pc-only" id="endfield">
+      <div class="ef-head"><span class="tag">GAME</span><span class="ef-status" id="efStatus"></span></div>
+      <div class="ef-title">ARKNIGHTS<span>:</span> ENDFIELD</div>
+      <div class="ef-row"><span class="ef-start">▶ STARTEN</span><span class="ef-reset" id="efReset"></span></div>
+      <span class="badge" id="efBadge">!</span>
+      <span class="ef-done" id="efDone">✓ ERLEDIGT</span>
+    </button>
+    <!-- iPad: Apple Notizen + Endfield-Reminder -->
+    <div class="corner tl tab-only phone-too" id="tabTL">
+      <a class="notes-btn no-phone" id="appleNotes" target="_blank" rel="noopener">
+        <span class="tag">APP</span>
+        <span class="nb-title">NOTIZEN</span>
+        <span class="nb-sub">Apple Notizen öffnen ›</span>
+      </a>
+      <div class="ef-chip" id="efChip">
+        <span class="ef-dot"></span>
+        <span class="ef-chip-txt"><b>ENDFIELD</b> <span id="efChipStatus"></span></span>
+        <span class="ef-chip-reset" id="efChipReset"></span>
+        <button class="ef-chip-btn" id="efChipDone">✓</button>
+      </div>
+    </div>
+
+    <div class="corner tr" id="clock">
+      <div class="time"><span id="hhmm">--:--</span><span id="ss">--</span></div>
+      <div class="date" id="date"></div>
+    </div>
+    <div id="topbar"><button id="notiBtn" class="no-phone">MELDUNGEN<span id="notiCnt"></span></button><button id="designBtn" class="no-phone">DESIGN</button><button id="settingsBtn">EINSTELLUNGEN</button></div>
+  </header>
+
+  <main class="plane" id="center">
+    <section class="view active" id="view-home">
+      <div class="home-title">
+        <span class="sub">ENDFIELD INDUSTRIES · TERMINAL</span>
+        <h1 id="greeting">Hallo, Nutzer</h1>
+        <div id="dayline" class="no-phone"></div>
+      </div>
+      <div class="cards">
+        <button class="card" data-view="prod">
+          <span class="idx">01</span><span class="card-live no-phone" id="prodLive"></span><span class="badge" id="prodBadge"></span>
+          <span class="card-kicker">PRODUCTIVITY</span>
+          <svg class="card-ico" viewBox="0 0 24 24"><path d="M7 4h10v17H7z"/><path d="M10 3h4v3h-4z"/><path d="M9.5 11l1.5 1.5 3-3M9.5 16.5h5"/></svg>
+          <span class="card-line"></span>
+          <span class="card-status" id="prodStatus"></span>
+        </button>
+        <button class="card" data-view="sport">
+          <span class="idx">02</span><span class="card-live no-phone" id="sportLive"></span><span class="badge" id="sportBadge">!</span>
+          <span class="card-kicker">TRAINING</span>
+          <svg class="card-ico" viewBox="0 0 24 24"><path d="M3 9v6M6 7v10M18 7v10M21 9v6M6 12h12"/></svg>
+          <span class="card-line"></span>
+          <span class="card-status" id="sportStatus"></span>
+        </button>
+        <button class="card no-phone" data-view="fun">
+          <span class="idx">03</span><span class="card-live no-phone" id="funLive"></span>
+          <span class="card-kicker">ENTERTAINMENT</span>
+          <svg class="card-ico" viewBox="0 0 24 24"><path d="M7 8h10a4 4 0 0 1 4 4l.6 4.2a2 2 0 0 1-3.5 1.6L16 15H8l-2.1 2.8a2 2 0 0 1-3.5-1.6L3 12a4 4 0 0 1 4-4z"/><path d="M8 10.5v3M6.5 12h3"/><circle cx="15.5" cy="11" r=".6"/><circle cx="17" cy="13" r=".6"/></svg>
+          <span class="card-line"></span>
+          <span class="card-status" id="funStatus"></span>
+        </button>
+        <button class="card phone-only wide" data-view="brief">
+          <span class="badge" id="briefBadge2"></span>
+          <span class="card-kicker">BRIEFING</span>
+          <span class="card-status" id="briefStatus">Was steht an?</span>
+        </button>
+        <button class="card phone-only" data-open="cal-open">
+          <span class="idx">03</span>
+          <span class="card-kicker">CALENDAR</span>
+          <svg class="card-ico" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+          <span class="card-line"></span>
+          <span class="card-status" id="calStatus"></span>
+        </button>
+        <button class="card phone-only" data-view="alarm">
+          <span class="idx">05</span>
+          <span class="card-kicker">ALARM</span>
+          <svg class="card-ico" viewBox="0 0 24 24"><circle cx="12" cy="13" r="7"/><path d="M12 9v4l2.5 2M5 4 2.5 6.5M19 4l2.5 2.5"/></svg>
+          <span class="card-line"></span>
+          <span class="card-status" id="alStatus">Kein Wecker</span>
+        </button>
+        <button class="card phone-only" data-open="music-open">
+          <span class="idx">04</span>
+          <span class="card-kicker">MUSIC</span>
+          <svg class="card-ico" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>
+          <span class="card-line"></span>
+          <span class="card-status" id="musStatus">Deine Musik</span>
+        </button>
+      </div>
+      <div id="installBox" class="hidden"></div>
+    </section>
+    <section class="view" id="view-prod"></section>
+    <section class="view" id="view-sport"></section>
+    <section class="view" id="view-fun"></section>
+    <section class="view" id="view-finance"></section>
+    <section class="view" id="view-brief"></section>
+    <section class="view" id="view-alarm"></section>
+    <section class="view" id="view-settings"></section>
+  </main>
+
+  <footer class="plane">
+    <a class="corner bl tile-msg no-phone" id="whatsapp" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" class="ico"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      <div><div class="msg-title">WhatsApp</div><div class="msg-sub">Nachrichten</div></div>
+    </a>
+    <div id="askWrap">
+      <div id="answer" class="hidden">
+        <div class="ans-head"><span class="tag">CLAUDE</span><button class="link-btn" id="ansNew">Neuer Chat</button><button class="link-btn" id="ansCopy">Kopieren</button><button class="link-btn" id="ansClose">✕</button></div>
+        <div class="ans-body" id="ansBody"></div>
+      </div>
+      <form id="askbar" autocomplete="off">
+        <span class="ask-tag">CLAUDE</span>
+        <input id="askInput" placeholder="Frag Claude etwas …" enterkeyhint="send">
+        <button type="button" class="ask-btn hidden" id="askMic" title="Sprechen"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></button>
+        <button type="submit" class="ask-btn send" id="askSend" title="Senden"><svg viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6"/></svg></button>
+      </form>
+    </div>
+    <button class="corner br tile-msg no-phone" id="briefTile">
+      <svg viewBox="0 0 24 24" class="ico"><path d="M4 4h16v12H8l-4 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 8.5h8M8 12h5" stroke="currentColor" stroke-width="1.6"/></svg>
+      <div><div class="msg-title">Beratung</div><div class="msg-sub" id="briefSub">Was steht an?</div></div>
+      <span class="badge" id="briefBadge"></span>
+    </button>
+    <div id="hint" class="pc-only"><kbd id="hotkeyLabel">Strg+Umschalt+E</kbd> öffnen/schließen · <kbd>Esc</kbd> zurück</div>
+  </footer>
+</div></div>
+
+<div id="offChip" class="hidden">OFFLINE</div>
+<div id="notiPanel" class="hidden"></div>
+<div id="dsPanel" class="hidden"></div>
+<!-- Kalender (links) -->
+<button class="side-tab left" id="calTab"><span>KALENDER</span></button>
+<aside class="side left" id="cal">
+  <div class="m-head"><span class="tag">PLAN</span><h2>Kalender</h2><button class="icon-btn" id="calClose">‹</button></div>
+  <div class="cal-nav"><button class="icon-btn" id="calPrev">‹</button><span id="calMonth"></span><button class="icon-btn" id="calNext">›</button><button class="btn small ghost" id="calToday">HEUTE</button></div>
+  <div class="cal-grid" id="calGrid"></div>
+  <div class="cal-day">
+    <div class="sec-title" id="calDayTitle"></div>
+    <div id="calDayList"></div>
+    <form class="row-form" id="calForm"><input id="calTitle" placeholder="Neuer Termin"><input id="calTime" type="time" aria-label="Uhrzeit"><button class="btn small" title="Termin eintragen">+</button><select id="calRep" aria-label="Wiederholung"></select><label id="calUntilW" class="hidden">bis <input id="calUntil" type="date"></label></form>
+  </div>
+</aside>
+
+<div id="rssBrowser" class="hidden no-phone"></div>
+<!-- Handy: Podcast-Modus -->
+<div id="phPod" class="hidden">
+  <img id="podBg" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" aria-hidden="true" decoding="async">
+  <canvas id="podScene" aria-hidden="true"></canvas>
+  <video id="podWach" muted loop playsinline preload="auto" aria-hidden="true"></video>
+  <div class="phl-top"><button class="phl-x" id="podClose" aria-label="Schließen">✕</button><div class="phl-title">PODCAST</div><button class="phl-x" id="podDarkBtn" aria-label="Bildschirm abdunkeln">☾</button></div>
+  <div class="pod-main">
+    <h2 id="podTitle"></h2>
+    <div class="phl-seek" id="podSeek"><i id="podProg"></i></div>
+    <div class="pod-times"><span id="podCur">0:00</span><span id="podLeft"></span></div>
+    <div class="phl-ctrl pod-ctrl"><button id="podBack" aria-label="15 Sekunden zurück">−15</button><button id="podPlay" class="play" aria-label="Abspielen">▶</button><button id="podFwd" aria-label="30 Sekunden vor">+30</button></div>
+    <div class="pod-vol"><span>PODCAST</span><input type="range" id="podVol" min="0" max="100" value="80" aria-label="Lautstärke Podcast"></div>
+    <div class="pod-vol"><span>REGEN</span><input type="range" id="podAmbVol" min="0" max="100" value="50" aria-label="Lautstärke Hintergrund"></div>
+    <div class="pod-btns"><button class="pod-more" id="podPick">FOLGEN ▾</button><button class="pod-more" id="podMore" aria-expanded="false">EINSTELLUNGEN ▾</button></div>
+    <div class="pod-list hidden" id="podList"></div>
+    <div class="pod-opts hidden" id="podOpts">
+    <div class="pod-lbl">TEMPO</div><div class="pod-chips" id="podRates"></div>
+    <div class="pod-lbl">STOPP</div><div class="pod-chips" id="podSleep"></div>
+    <div class="pod-info" id="podSleepInfo"></div>
+    <div class="pod-lbl">HINTERGRUND</div><div class="pod-chips" id="podAmb"></div>
+    </div>
+    <div class="pod-msg" id="podMsg"></div>
+    <div class="pod-keys no-phone">Leertaste Play/Pause · ← −15 s · → +30 s · Esc schließen</div>
+  </div>
+  <div id="podDark" class="hidden"><div id="podDarkTime"></div><div class="pod-hint">Tippen zum Aufwecken</div></div>
+</div>
+<!-- Handy: Lyrics im Vollbild -->
+<div id="phLyr" class="phone-only hidden">
+  <div class="phl-top"><button class="phl-x" id="phLyrClose" aria-label="Schließen">✕</button><div class="phl-title" id="phLyrTitle"></div><button class="phl-x" id="phLyrAdjBtn" aria-label="Timing anpassen">⇄</button></div>
+  <div id="phLyrView"><div id="phLyrTrack"></div></div>
+  <div id="phLyrMsg"></div>
+  <div class="phl-bot">
+    <div id="phLyrTools" class="hidden"></div>
+    <span id="phLyrInfo"></span>
+    <div class="phl-seek" id="phLyrSeek"><i id="phLyrProg"></i></div>
+    <div class="phl-ctrl"><button id="phLyrPrev" aria-label="Zurück">⏮</button><button id="phLyrPlay" class="play" aria-label="Abspielen">▶</button><button id="phLyrNext" aria-label="Weiter">⏭</button></div>
+  </div>
+</div>
+<!-- Musik (rechts, nur PC) -->
+<button class="side-tab right" id="musicTab"><span>♪ MUSIK</span></button>
+<aside class="side right" id="music">
+  <div class="m-head"><span class="tag">AUDIO</span><h2>Musik</h2><button class="icon-btn" id="mClose">›</button></div>
+  <div class="m-player">
+    <div class="m-video" id="mVideoWrap"><video id="player" preload="metadata" playsinline></video></div>
+    <div class="m-nowrow"><div class="m-cover" id="mCover" aria-hidden="true">♪</div><div class="m-nowtxt"><div class="m-now" id="mNow">Nichts ausgewählt</div><div class="m-art" id="mArt"></div></div></div>
+    <input type="range" id="mSeek" min="0" max="1000" value="0">
+    <div class="m-times"><span id="mCur">0:00</span><span id="mDur">0:00</span></div>
+    <div class="m-ctrl">
+      <button class="icon-btn" id="mShuffle" title="Zufall">⤨</button>
+      <button class="icon-btn" id="mPrev">⏮</button>
+      <button class="icon-btn big" id="mPlay">▶</button>
+      <button class="icon-btn" id="mNext">⏭</button>
+      <button class="icon-btn" id="mRepeat" title="Wiederholen">↻</button>
+    </div>
+    <div class="m-vol"><span class="m-volico">🔊</span><input type="range" id="mVol" min="0" max="100" value="80"><button class="btn small ghost" id="mEq">KLANG</button><button class="btn small ghost phone-only" id="mLyrBtn" title="Songtext im Vollbild">TEXT</button><button class="btn small ghost" id="mPodBtn" title="Podcast-Modus im Vollbild">PODCAST</button></div>
+    <div class="m-eq hidden" id="mEqPanel"></div>
+  </div>
+  <div class="m-lib">
+    <div class="m-tabs" id="mTabs"><button class="m-tab on" id="mLibBtn">Bibliothek</button><button class="m-tab" id="mRssBtn" title="Podcasts per RSS abonnieren">Podcasts</button><button class="m-tab" id="mDlBtn" title="Von YouTube &amp; Co. herunterladen">Download</button><button class="m-tab" id="mExport" title="Playlists fürs Handy speichern">Export</button></div>
+    <div class="m-plbar" id="mPlBar"><button class="m-plback" id="mPlBack" title="Alle Playlists zeigen"><span class="m-plgridico">▦</span><span class="m-plcur"><small>PLAYLIST</small><b id="mPlName">Alle Titel</b></span><span class="m-plcnt" id="mPlCnt"></span><span class="m-plchev">▾</span></button><button class="icon-btn" id="mNewPl" title="Neue Playlist">＋</button><button class="icon-btn hidden" id="mRenPl" title="Playlist umbenennen">✎</button><button class="icon-btn hidden" id="mDelPl" title="Playlist löschen">🗑</button></div>
+    <div class="m-plgrid hidden" id="mChips"></div><div class="m-src hidden"><select id="mSource"></select></div>
+    <div class="m-newpl hidden" id="mRenPlForm"><input id="mRenPlName" placeholder="Neuer Name"><button class="btn small" id="mRenPlOk">OK</button></div>
+    <div class="m-dl hidden no-phone" id="mDlPanel"></div>
+    <div class="m-dl hidden no-phone" id="mRssPanel"></div>
+    <div class="m-dl hidden no-phone" id="mExpPanel"></div>
+    <div class="m-newpl hidden" id="mNewPlForm"><input id="mNewPlName" placeholder="Name der Playlist"><button class="btn small" id="mNewPlOk">OK</button></div>
+    <div class="m-searchw"><input class="m-search" id="mSearch" placeholder="Titel suchen …"></div>
+    <div class="m-list" id="mList"></div>
+    <div class="m-foot pc-mus"><input id="mFolder" placeholder="Musikordner, z. B. ~/Music"><button class="btn small ghost" id="mScan">LADEN</button></div>
+    <div class="m-foot web-mus"><span id="mCount">Musik vom Handy</span><button class="btn small" id="mAddFolder">ORDNER EINLESEN</button><button class="btn small ghost" id="mAddFiles">+ DATEIEN</button><button class="btn small ghost m-clear" id="mClear">ALLE LÖSCHEN</button></div>
+  </div>
+</aside>
+
+<!-- Audio-Visualizer -->
+<canvas id="vizFx" class="hidden"></canvas>
+<div id="viz" class="hidden">
+  <div id="vizBg"></div>
+  <canvas id="vizCanvas"></canvas>
+  <div id="vizFlash"></div>
+  <div id="vizLyr" class="hidden"><div id="lyrView"><div id="lyrTrack"></div></div><div id="lyrMsg"></div><div id="lyrFoot"><span id="lyrInfo"></span><button id="lyrGear" title="Lyrics-Einstellungen">⚙ LYRICS</button></div><div id="lyrTools" class="hidden"></div></div>
+  <div class="viz-top"><button class="back" id="vizBack">‹ ZURÜCK</button><span class="viz-tag">SU-57 // AUDIO LINK</span></div>
+  <div class="viz-bottom">
+    <div class="viz-now" id="vizNow">Keine Musik</div>
+    <div class="viz-prog"><i id="vizProg"></i></div>
+    <div class="viz-ctrl"><button class="icon-btn" id="vizShuffle" title="Zufall">⤨</button><button class="icon-btn" id="vizPrev">⏮</button><button class="icon-btn big" id="vizPlay">▶</button><button class="icon-btn" id="vizNext">⏭</button><button class="icon-btn" id="vizRepeat" title="Schleife: aus → alle → ein Song">↻</button></div>
+    <div class="viz-row2"><button class="viz-volico" id="vizVolIco" title="Stumm">🔊</button><input type="range" id="vizVol" min="0" max="100" value="80"><button class="btn small ghost" id="vizEq">KLANG</button><button class="btn small ghost" id="vizLib">MUSIK</button><button class="btn small ghost" id="vizLyrBtn" title="Songtext oben einblenden">TEXT</button></div>
+    <div class="viz-eq hidden" id="vizEqPanel"></div>
+  </div>
+</div>
+
+<div id="modal" class="hidden"><div class="modal-box" id="modalBox"></div></div>
+<div id="toast"></div>
+<div id="boot">ENDFIELD HUB · VERBINDE …</div>
+
+<script src="lite.js"></script>
+<script>const TRAINING = { name: "", rules: [], days: Array.from({ length: 7 }, () => ({ title: "", focus: "", duration: "", rest: true, blocks: [] })) };</script>
+<script src="app.js"></script>
+</body>
+</html>
